@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coco, a bunny for your desktop</title>
+<meta name="description" content="Coco is a free little bunny who lives on your Windows desktop. She walks, climbs your windows, eats popcorn with your videos and talks in Hinglish.">
+<link rel="icon" href="pictures/face.png">
+<style>
+@font-face { font-family: Nunito; src: url(pictures/nunito.woff2) format('woff2'); font-weight: 200 1000; font-display: swap; }
+:root { --ink: #43294f; --soft: #6f577c; --plum: #7d50a3; --deep: #633b86; --lilac: #f1e6f8; --line: #e8d8f0; --bg: #fff7f9; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 500 17px/1.6 Nunito, 'Segoe UI', sans-serif; }
+main, footer { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
+h1 { font-size: clamp(38px, 6.4vw, 68px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 900; margin: 0 0 16px; text-wrap: balance; }
+h2 { font-size: 30px; line-height: 1.2; font-weight: 900; margin: 0 0 8px; text-wrap: balance; } h3 { font-size: 18px; font-weight: 800; margin: 0; }
+p { margin: 0 0 14px; max-width: 62ch; } a { color: var(--deep); }
+.hero { background: linear-gradient(115deg, #ffe3ea, #ecdcf8); overflow: hidden; }
+.hero > div { max-width: 1060px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; align-items: end; }
+.hero .words { padding: 84px 0 76px; align-self: center; } .hero p { font-size: 20px; line-height: 1.5; } .hero p.small { font-size: 15px; }
+.hero img { width: 100%; max-width: 440px; height: auto; display: block; justify-self: end; margin-bottom: -4px; }
+.get { display: inline-block; background: var(--plum); color: #fff; text-decoration: none; font-weight: 800; font-size: 19px; border-radius: 16px; padding: 14px 26px; margin: 8px 0 10px; } .get:hover { background: var(--deep); }
+:focus-visible { outline: 3px solid #a46fd0; outline-offset: 3px; }
+.small { color: var(--soft); font-size: 15px; }
+section { padding: 60px 0 0; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 22px 0 0; padding: 0; list-style: none; }
+.grid li { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 12px 18px 18px; text-align: center; } .grid img { width: 100%; max-width: 200px; aspect-ratio: 1; object-fit: contain; } .grid p { margin: 4px 0 0; color: var(--soft); font-size: 15px; line-height: 1.45; }
+.steps { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-top: 22px; } .steps ol { margin: 0; padding-left: 24px; } .steps li { margin: 10px 0; padding-left: 6px; } .steps li::marker { font-weight: 900; color: var(--plum); }
+code { font: 14px/1.5 Consolas, monospace; overflow-wrap: anywhere; background: var(--lilac); border-radius: 7px; padding: 2px 7px; }
+.facts { columns: 2; column-gap: 44px; padding-left: 20px; margin: 16px 0 0; } .facts li { margin: 0 0 10px; break-inside: avoid; }
+footer { padding: 56px 24px 48px; color: var(--soft); font-size: 15px; }
+@media (max-width: 820px) { .hero > div { grid-template-columns: 1fr; } .hero .words { padding: 52px 0 0; } .hero img { justify-self: center; max-width: 320px; } .grid { grid-template-columns: 1fr 1fr; } .facts { columns: 1; } .steps { padding: 22px 20px; } }
+</style>
+</head>
+<body>
+<div class="hero"><div>
+  <div class="words">
+    <h1>Coco lives on your desktop</h1>
+    <p>A tiny bunny who strolls along your taskbar, climbs your windows, plays with you and talks to you in Hinglish.</p>
+    
+    <a class="get" id="get" href="https://github.com/arnavaditya28/coco/releases/download/v1.3.0/Coco-Setup-1.3.0.exe">Download for Windows</a>
+    <p class="small">Free. Windows 10 or 11, 64-bit. Version 1.3.0, 305 MB.</p>
+  </div>
+  <img src="pictures/wave.webp" alt="Coco, a pink lop-eared bunny in a purple hoodie, laughing and waving" width="620" height="600">
+</div></div>
+<main>
+  <section>
+    <h2>What she does all day</h2>
+    <p>She notices what kind of app you have open, and finds something to do.</p>
+    <ul class="grid">
+      <li><img src="pictures/popcorn.webp" alt=""><h3>Watches with you</h3><p>Popcorn, gasps and giggles during videos.</p></li>
+      <li><img src="pictures/dance.webp" alt=""><h3>Dances</h3><p>Bhangra, as soon as music comes on.</p></li>
+      <li><img src="pictures/flag.webp" alt=""><h3>Cheers for India</h3><p>She brings her own flag to the cricket.</p></li>
+      <li><img src="pictures/climb.webp" alt=""><h3>Climbs</h3><p>Up your open windows. Sometimes she falls.</p></li>
+      <li><img src="pictures/type.webp" alt=""><h3>Types along</h3><p>Now and then, on a very small keyboard.</p></li>
+      <li><img src="pictures/carrot.webp" alt=""><h3>Takes breaks</h3><p>And reminds you to drink water and get up too.</p></li>
+      <li><img src="pictures/flower.webp" alt=""><h3>Becomes your friend</h3><p>The longer you know her, the sweeter she gets.</p></li>
+      <li><img src="pictures/bed.webp" alt=""><h3>Sleeps in her corner</h3><p>Give her a bed, a plant and a cushion on your taskbar.</p></li>
+      <li><img src="pictures/talk.webp" alt=""><h3>Talks with you</h3><p>Hold a button, speak Hinglish, and hear her answer.</p></li>
+      <li><img src="pictures/ball.webp" alt=""><h3>Plays fetch</h3><p>Throw her ball. She brings it back.</p></li>
+      <li><img src="pictures/janken.webp" alt=""><h3>Stone, paper, scissors</h3><p>She is very proud when she wins.</p></li>
+      <li><img src="pictures/peek.webp" alt=""><h3>Hide and seek</h3><p>Behind your windows, with her ears sticking out.</p></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Dressed for the day</h2>
+    <ul class="grid">
+      <li><img src="pictures/look-hoodie.webp" alt=""><h3>Her hoodie</h3></li><li><img src="pictures/look-kurta.webp" alt=""><h3>Kurta</h3></li><li><img src="pictures/look-santa.webp" alt=""><h3>Santa cap</h3></li><li><img src="pictures/look-raincoat.webp" alt=""><h3>Raincoat</h3></li>
+    </ul>
+  </section>
+  <section>
+    <h2>How to install her</h2>
+    <div class="steps"><ol>
+      <li>Open the file you downloaded.</li>
+      <li>Windows will probably say <b>"Windows protected your PC"</b>. It says this about every app without a paid certificate, and Coco is a free hobby project without one. Choose <b>More info</b>, then <b>Run anyway</b>.</li>
+      <li>Choose a folder and press Install. Coco appears above your taskbar.</li>
+    </ol>
+    <p class="small" style="margin:18px 0 0">Only do this with a file from the person who sent you this page. To check that yours was not changed, run <code>Get-FileHash Coco-Setup-1.3.0.exe</code> in PowerShell and compare: <code>943173669fb195a79d5987b647cebaa4f28270633dd5f5ee6aa14144cffbde1b</code></p></div>
+  </section>
+  <section>
+    <h2>What she knows about you</h2>
+    <ul class="facts">
+      <li>No account, no ads, no tracking, and no server of her own.</li>
+      <li>She sees that keys are pressed, never which ones.</li>
+      <li>She checks the front window's name to tell a video from work, then forgets it. You can switch this off.</li>
+      <li>Your tasks, chats and her memories stay on your PC.</li>
+      <li>AI chat is optional and off at first. It can run fully on your PC. If you choose an online AI, your messages go to that company.</li>
+      <li>The microphone is on only while you hold the talk button. Your voice is understood on your PC and is not kept.</li>
+      <li>Weather is off until you choose a city. Then only its rough position goes to Open-Meteo.com.</li>
+      <li>Right-click her to hide her, quiet her or quit.</li>
+    </ul>
+  </section>
+</main>
+<footer>Coco's voice was made with Indus Pocket TTS by Indus Labs (CC BY 4.0), with the pitch raised. She listens with Whisper-Hindi2Hinglish-Swift by Oriserve (Apache 2.0). Weather by Open-Meteo.com (CC BY 4.0). Font: Nunito (SIL Open Font License 1.1).</footer>
+</body>
+</html>
